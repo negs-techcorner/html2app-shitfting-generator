@@ -1,0 +1,9 @@
+{
+  "appId": "com.techcorner.shitftinggenerator",
+  "appName": "Shitfting Generator",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
